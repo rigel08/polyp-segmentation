@@ -1,0 +1,57 @@
+{
+ "train": {
+  "images": 800,
+  "median_polyp_area_pct": 11.390733990944451,
+  "p10_polyp_area_pct": 3.4315641087645514,
+  "p90_polyp_area_pct": 31.84762291361391,
+  "min_polyp_area_pct": 0.4739268974883774,
+  "max_polyp_area_pct": 81.18197138419852,
+  "images_with_2plus_polyps": 34,
+  "height_range": [
+   352,
+   1072
+  ],
+  "width_range": [
+   370,
+   1920
+  ]
+ },
+ "val": {
+  "images": 100,
+  "median_polyp_area_pct": 12.814491498001894,
+  "p10_polyp_area_pct": 3.3938660731689154,
+  "p90_polyp_area_pct": 30.927662897236953,
+  "min_polyp_area_pct": 1.298932384341637,
+  "max_polyp_area_pct": 56.19673969546349,
+  "images_with_2plus_polyps": 5,
+  "height_range": [
+   433,
+   1070
+  ],
+  "width_range": [
+   475,
+   1348
+  ]
+ },
+ "test": {
+  "images": 100,
+  "median_polyp_area_pct": 10.479226582622056,
+  "p10_polyp_area_pct": 3.291658521215303,
+  "p90_polyp_area_pct": 32.454692530246476,
+  "min_polyp_area_pct": 0.691181815178247,
+  "max_polyp_area_pct": 60.82089789684686,
+  "images_with_2plus_polyps": 9,
+  "height_range": [
+   421,
+   1070
+  ],
+  "width_range": [
+   332,
+   1348
+  ]
+ },
+ "mean_foreground_pct_all": 15.390989411452589,
+ "near_duplicate_groups": 27,
+ "images_in_near_duplicate_groups": 65,
+ "largest_group": 8
+}

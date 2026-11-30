@@ -1,0 +1,3 @@
+Looking for repeat views among 1000 images (several minutes)...
+Wrote splits/split.json
+{'train': 800, 'val': 100, 'test': 100} | repeat-view groups: 27

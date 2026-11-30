@@ -1,0 +1,4 @@
+# Gradio itself is installed by Spaces from sdk_version in README.md.
+numpy==2.4.6
+opencv-python-headless==5.1.0.95
+onnxruntime==1.32.0

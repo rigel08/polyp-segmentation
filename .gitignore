@@ -1,0 +1,15 @@
+.venv/
+data/
+checkpoints/
+exports/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.gradio/
+.claude/
+# Figures that show images from datasets we may not redistribute.
+results/figures/external_cases_*.png
+space/__pycache__/
+# Model copy for the Spaces demo (rebuild with python -m src.build_space).
+space/model.onnx

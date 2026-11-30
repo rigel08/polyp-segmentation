@@ -1,0 +1,32 @@
+{"model": "resnet34", "run_name": "resnet34_strongaug", "pretrained": true, "epochs": 30, "augment": "strong", "batch_size": 8, "lr": 0.0003, "weight_decay": 0.0001, "seed": 42, "image_size": 256, "n_train": 800, "n_val": 100, "parameters": 24436369, "device": "mps", "torch": "2.15.0", "machine": "macOS-27.0.1-arm64-arm-64bit"}
+epoch   1/30  train loss 0.9853  val loss 0.6772  val Dice 0.7672   50.8s  * best
+epoch   2/30  train loss 0.6264  val loss 0.4693  val Dice 0.7872   66.4s  * best
+epoch   3/30  train loss 0.4899  val loss 0.3618  val Dice 0.8377  103.1s  * best
+epoch   4/30  train loss 0.4462  val loss 0.4372  val Dice 0.7870  109.1s
+epoch   5/30  train loss 0.4237  val loss 0.3335  val Dice 0.8482  103.3s  * best
+epoch   6/30  train loss 0.4073  val loss 0.2740  val Dice 0.8732   96.0s  * best
+epoch   7/30  train loss 0.3715  val loss 0.3105  val Dice 0.8477   80.5s
+epoch   8/30  train loss 0.3636  val loss 0.3201  val Dice 0.8408   85.5s
+epoch   9/30  train loss 0.3639  val loss 0.3230  val Dice 0.8386   82.2s
+epoch  10/30  train loss 0.3359  val loss 0.2641  val Dice 0.8723   83.8s
+epoch  11/30  train loss 0.3194  val loss 0.2483  val Dice 0.8808   82.6s  * best
+epoch  12/30  train loss 0.3185  val loss 0.2433  val Dice 0.8741   91.3s
+epoch  13/30  train loss 0.3061  val loss 0.2293  val Dice 0.8838   81.0s  * best
+epoch  14/30  train loss 0.3042  val loss 0.2414  val Dice 0.8808   84.2s
+epoch  15/30  train loss 0.2899  val loss 0.2229  val Dice 0.8841   85.3s  * best
+epoch  16/30  train loss 0.2685  val loss 0.2377  val Dice 0.8802  108.6s
+epoch  17/30  train loss 0.2764  val loss 0.2349  val Dice 0.8830   91.8s
+epoch  18/30  train loss 0.2580  val loss 0.2357  val Dice 0.8810   77.6s
+epoch  19/30  train loss 0.2442  val loss 0.2333  val Dice 0.8824   96.6s
+epoch  20/30  train loss 0.2463  val loss 0.2239  val Dice 0.8892   87.9s  * best
+epoch  21/30  train loss 0.2315  val loss 0.2184  val Dice 0.8933   86.5s  * best
+epoch  22/30  train loss 0.2207  val loss 0.2222  val Dice 0.8928   78.7s
+epoch  23/30  train loss 0.2198  val loss 0.2070  val Dice 0.8985   91.4s  * best
+epoch  24/30  train loss 0.2056  val loss 0.2089  val Dice 0.8963   87.2s
+epoch  25/30  train loss 0.2067  val loss 0.2034  val Dice 0.8995  124.4s  * best
+epoch  26/30  train loss 0.1929  val loss 0.2024  val Dice 0.8999   93.2s  * best
+epoch  27/30  train loss 0.1927  val loss 0.2053  val Dice 0.8984   86.8s
+epoch  28/30  train loss 0.1890  val loss 0.2022  val Dice 0.8984   69.8s
+epoch  29/30  train loss 0.1822  val loss 0.2051  val Dice 0.8988   73.5s
+epoch  30/30  train loss 0.1971  val loss 0.2053  val Dice 0.8990   77.6s
+done in 44.0 min; best val Dice 0.8999; checkpoint checkpoints/resnet34_strongaug.pt

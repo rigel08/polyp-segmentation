@@ -1,0 +1,702 @@
+{
+ "selected_on_kvasir_validation": {
+  "run_name": "resnet34",
+  "tta": true,
+  "label": "ResNet34 U-Net (ImageNet) + TTA",
+  "threshold": 0.4,
+  "val_mean_dice": 0.9110659239259568,
+  "rule": "highest mean Dice on validation"
+ },
+ "size_bin_edges_pct": [
+  7.102644087938205,
+  16.999491855079405
+ ],
+ "runs": [
+  {
+   "run": "resnet34_strongaug",
+   "tta": false,
+   "dataset": "Kvasir-SEG test",
+   "threshold": 0.4,
+   "n_images": 100,
+   "per_image_dice": {
+    "mean": 0.8954308786655573,
+    "ci95": [
+     0.8642254639128293,
+     0.9215268093703416
+    ],
+    "median": 0.9504049452119401
+   },
+   "per_image_iou": {
+    "mean": 0.8334306101120811,
+    "ci95": [
+     0.7969117413988986,
+     0.8655089382947259
+    ],
+    "median": 0.9054968712330709
+   },
+   "per_image_precision": {
+    "mean": 0.8961512345837914,
+    "ci95": [
+     0.8629678938504377,
+     0.9247803433521412
+    ],
+    "median": 0.9539407211388726
+   },
+   "per_image_recall": {
+    "mean": 0.920786071326738,
+    "ci95": [
+     0.8883375559183541,
+     0.946282669217808
+    ],
+    "median": 0.9683338664374084
+   },
+   "pixel_pooled": {
+    "precision": {
+     "value": 0.9069354255361147,
+     "ci95": [
+      0.8690578031034445,
+      0.9400196241799355
+     ]
+    },
+    "recall": {
+     "value": 0.9067483559228159,
+     "ci95": [
+      0.8695155359496534,
+      0.9364120618650834
+     ]
+    }
+   },
+   "mean_dice_at_threshold_0.5": 0.8966162762414767,
+   "images_dice_below_0.5": 4,
+   "images_with_no_overlap": 1,
+   "images_dice_at_least_0.9": 73,
+   "area_error_percentage_points": {
+    "mean_absolute": 2.4328141644011843,
+    "median_absolute": 0.5505714850440171
+   }
+  },
+  {
+   "run": "resnet34_strongaug",
+   "tta": false,
+   "dataset": "ETIS-LaribPolypDB",
+   "threshold": 0.4,
+   "n_images": 196,
+   "per_image_dice": {
+    "mean": 0.65766893004786,
+    "ci95": [
+     0.6073105658208955,
+     0.70633016129278
+    ],
+    "median": 0.8226398632706698
+   },
+   "per_image_iou": {
+    "mean": 0.5786432933509428,
+    "ci95": [
+     0.5310675924602568,
+     0.6252356421216899
+    ],
+    "median": 0.6987157525744677
+   },
+   "per_image_precision": {
+    "mean": 0.6241384149114153,
+    "ci95": [
+     0.5740794475160279,
+     0.6727704172423745
+    ],
+    "median": 0.7706419926192822
+   },
+   "per_image_recall": {
+    "mean": 0.754128503801727,
+    "ci95": [
+     0.7004076914095428,
+     0.8048021222402413
+    ],
+    "median": 0.9650583030195843
+   },
+   "pixel_pooled": {
+    "precision": {
+     "value": 0.6482458209543186,
+     "ci95": [
+      0.5551046959155722,
+      0.7378371187706916
+     ]
+    },
+    "recall": {
+     "value": 0.8872972149488217,
+     "ci95": [
+      0.8550792509127901,
+      0.9138356683651001
+     ]
+    }
+   },
+   "mean_dice_at_threshold_0.5": 0.6611993684220352,
+   "images_dice_below_0.5": 46,
+   "images_with_no_overlap": 31,
+   "images_dice_at_least_0.9": 67,
+   "area_error_percentage_points": {
+    "mean_absolute": 2.212194625600272,
+    "median_absolute": 0.5423163054041491
+   },
+   "dice_minus_kvasir": {
+    "mean_difference": -0.23776194861769728,
+    "ci95": [
+     -0.29520173314496695,
+     -0.17964835660770123
+    ]
+   }
+  },
+  {
+   "run": "resnet34_strongaug",
+   "tta": false,
+   "dataset": "CVC-ClinicDB",
+   "threshold": 0.4,
+   "n_images": 62,
+   "per_image_dice": {
+    "mean": 0.7917372590614529,
+    "ci95": [
+     0.7182138413897854,
+     0.8584448685274695
+    ],
+    "median": 0.9161374297867408
+   },
+   "per_image_iou": {
+    "mean": 0.7214913404443177,
+    "ci95": [
+     0.648702766879735,
+     0.7887573163068688
+    ],
+    "median": 0.8452551842668695
+   },
+   "per_image_precision": {
+    "mean": 0.8066891294163238,
+    "ci95": [
+     0.7385824383975489,
+     0.86895077549685
+    ],
+    "median": 0.9142743003427151
+   },
+   "per_image_recall": {
+    "mean": 0.8137981594027779,
+    "ci95": [
+     0.7356847484742304,
+     0.8856290731209447
+    ],
+    "median": 0.971402562195034
+   },
+   "pixel_pooled": {
+    "precision": {
+     "value": 0.9044671913941194,
+     "ci95": [
+      0.8731920610672723,
+      0.9282663238862641
+     ]
+    },
+    "recall": {
+     "value": 0.7539505199205515,
+     "ci95": [
+      0.6113335902624545,
+      0.8848774171860824
+     ]
+    }
+   },
+   "mean_dice_at_threshold_0.5": 0.7921688427983851,
+   "images_dice_below_0.5": 8,
+   "images_with_no_overlap": 4,
+   "images_dice_at_least_0.9": 35,
+   "area_error_percentage_points": {
+    "mean_absolute": 2.061573607377539,
+    "median_absolute": 0.5624276620370369
+   },
+   "dice_minus_kvasir": {
+    "mean_difference": -0.10369361960410439,
+    "ci95": [
+     -0.181627135346104,
+     -0.030620414130280885
+    ]
+   }
+  },
+  {
+   "run": "resnet34_strongaug",
+   "tta": false,
+   "dataset": "CVC-ColonDB",
+   "threshold": 0.4,
+   "n_images": 380,
+   "per_image_dice": {
+    "mean": 0.7511292504222967,
+    "ci95": [
+     0.7223936744886078,
+     0.7783372513392378
+    ],
+    "median": 0.8748475357389804
+   },
+   "per_image_iou": {
+    "mean": 0.6617150668465511,
+    "ci95": [
+     0.6328922011022384,
+     0.6895575476179239
+    ],
+    "median": 0.7775368896369361
+   },
+   "per_image_precision": {
+    "mean": 0.7662321498151022,
+    "ci95": [
+     0.7369555169276636,
+     0.7937204974916721
+    ],
+    "median": 0.8744304220012256
+   },
+   "per_image_recall": {
+    "mean": 0.8000910034050258,
+    "ci95": [
+     0.7696749101614335,
+     0.8288309228200014
+    ],
+    "median": 0.956173555254255
+   },
+   "pixel_pooled": {
+    "precision": {
+     "value": 0.807163363154865,
+     "ci95": [
+      0.7641100794968725,
+      0.8456837342931876
+     ]
+    },
+    "recall": {
+     "value": 0.6992107401769662,
+     "ci95": [
+      0.6411583253971449,
+      0.7591488560996719
+     ]
+    }
+   },
+   "mean_dice_at_threshold_0.5": 0.7536023720399954,
+   "images_dice_below_0.5": 57,
+   "images_with_no_overlap": 23,
+   "images_dice_at_least_0.9": 170,
+   "area_error_percentage_points": {
+    "mean_absolute": 2.858579680909591,
+    "median_absolute": 0.616898954703833
+   },
+   "dice_minus_kvasir": {
+    "mean_difference": -0.14430162824326054,
+    "ci95": [
+     -0.1839930208754973,
+     -0.10337463844473341
+    ]
+   }
+  },
+  {
+   "run": "resnet34_strongaug",
+   "tta": false,
+   "dataset": "CVC-300",
+   "threshold": 0.4,
+   "n_images": 60,
+   "per_image_dice": {
+    "mean": 0.8712022686615326,
+    "ci95": [
+     0.8314137345292122,
+     0.9058225957253788
+    ],
+    "median": 0.9261388991745123
+   },
+   "per_image_iou": {
+    "mean": 0.7952719820256181,
+    "ci95": [
+     0.7466632089553312,
+     0.8380418598072076
+    ],
+    "median": 0.8624438873817841
+   },
+   "per_image_precision": {
+    "mean": 0.8130342882763263,
+    "ci95": [
+     0.7634273228734523,
+     0.8572961305848711
+    ],
+    "median": 0.8766777410951745
+   },
+   "per_image_recall": {
+    "mean": 0.9745998251594494,
+    "ci95": [
+     0.96698571208206,
+     0.9812881539035427
+    ],
+    "median": 0.9802982759789651
+   },
+   "pixel_pooled": {
+    "precision": {
+     "value": 0.7979371969646476,
+     "ci95": [
+      0.7235647855002268,
+      0.8660178940228542
+     ]
+    },
+    "recall": {
+     "value": 0.9721286862714948,
+     "ci95": [
+      0.9624972022779213,
+      0.9800656366981216
+     ]
+    }
+   },
+   "mean_dice_at_threshold_0.5": 0.8781774033205629,
+   "images_dice_below_0.5": 4,
+   "images_with_no_overlap": 0,
+   "images_dice_at_least_0.9": 43,
+   "area_error_percentage_points": {
+    "mean_absolute": 0.7726132404181184,
+    "median_absolute": 0.37177700348432086
+   },
+   "dice_minus_kvasir": {
+    "mean_difference": -0.024228610004024653,
+    "ci95": [
+     -0.07167622930309522,
+     0.021840376082991345
+    ]
+   }
+  },
+  {
+   "run": "resnet34_strongaug",
+   "tta": true,
+   "dataset": "Kvasir-SEG test",
+   "threshold": 0.4,
+   "n_images": 100,
+   "per_image_dice": {
+    "mean": 0.8986245898805792,
+    "ci95": [
+     0.8681248401629705,
+     0.9227090607449178
+    ],
+    "median": 0.9482019325968358
+   },
+   "per_image_iou": {
+    "mean": 0.8364078348289558,
+    "ci95": [
+     0.8009284934087586,
+     0.866764687053171
+    ],
+    "median": 0.9015064047145075
+   },
+   "per_image_precision": {
+    "mean": 0.9010679241220023,
+    "ci95": [
+     0.8683561910178942,
+     0.9286100473880136
+    ],
+    "median": 0.9592153253007251
+   },
+   "per_image_recall": {
+    "mean": 0.9199623770243417,
+    "ci95": [
+     0.8889751771707965,
+     0.9451893103614507
+    ],
+    "median": 0.9689282493980567
+   },
+   "pixel_pooled": {
+    "precision": {
+     "value": 0.9225686888956635,
+     "ci95": [
+      0.8895579001268002,
+      0.9496833319144082
+     ]
+    },
+    "recall": {
+     "value": 0.9021204298474016,
+     "ci95": [
+      0.8717250116380494,
+      0.9317520802353385
+     ]
+    }
+   },
+   "mean_dice_at_threshold_0.5": 0.8977189556488472,
+   "images_dice_below_0.5": 2,
+   "images_with_no_overlap": 1,
+   "images_dice_at_least_0.9": 74,
+   "area_error_percentage_points": {
+    "mean_absolute": 2.3157770046693766,
+    "median_absolute": 0.6132001005623255
+   }
+  },
+  {
+   "run": "resnet34_strongaug",
+   "tta": true,
+   "dataset": "ETIS-LaribPolypDB",
+   "threshold": 0.4,
+   "n_images": 196,
+   "per_image_dice": {
+    "mean": 0.6687560406450138,
+    "ci95": [
+     0.62028473069293,
+     0.7175931415173353
+    ],
+    "median": 0.8332965809859583
+   },
+   "per_image_iou": {
+    "mean": 0.5889284106689641,
+    "ci95": [
+     0.5418518596285,
+     0.6360929160570421
+    ],
+    "median": 0.7142398456125163
+   },
+   "per_image_precision": {
+    "mean": 0.63575918335707,
+    "ci95": [
+     0.585580342138538,
+     0.6860941385863742
+    ],
+    "median": 0.8002801795878856
+   },
+   "per_image_recall": {
+    "mean": 0.7673743196237764,
+    "ci95": [
+     0.7162930114961538,
+     0.8162568633812348
+    ],
+    "median": 0.9736664761659252
+   },
+   "pixel_pooled": {
+    "precision": {
+     "value": 0.7044704482412726,
+     "ci95": [
+      0.6250051986927802,
+      0.7772346013263418
+     ]
+    },
+    "recall": {
+     "value": 0.9082201380623661,
+     "ci95": [
+      0.8803815603783499,
+      0.9313009166952575
+     ]
+    }
+   },
+   "mean_dice_at_threshold_0.5": 0.6570219098082394,
+   "images_dice_below_0.5": 49,
+   "images_with_no_overlap": 30,
+   "images_dice_at_least_0.9": 71,
+   "area_error_percentage_points": {
+    "mean_absolute": 1.8140509087397156,
+    "median_absolute": 0.5200490133941778
+   },
+   "dice_minus_kvasir": {
+    "mean_difference": -0.22986854923556543,
+    "ci95": [
+     -0.28526628532647097,
+     -0.17301073266766223
+    ]
+   }
+  },
+  {
+   "run": "resnet34_strongaug",
+   "tta": true,
+   "dataset": "CVC-ClinicDB",
+   "threshold": 0.4,
+   "n_images": 62,
+   "per_image_dice": {
+    "mean": 0.7954694459795638,
+    "ci95": [
+     0.7243966008078976,
+     0.860750440974538
+    ],
+    "median": 0.9199799637173027
+   },
+   "per_image_iou": {
+    "mean": 0.7252353733261087,
+    "ci95": [
+     0.6528250904710275,
+     0.7924924868235621
+    ],
+    "median": 0.8518175926505465
+   },
+   "per_image_precision": {
+    "mean": 0.8064142027995975,
+    "ci95": [
+     0.738525209506901,
+     0.8684466705523896
+    ],
+    "median": 0.9118659740254293
+   },
+   "per_image_recall": {
+    "mean": 0.8348894833739751,
+    "ci95": [
+     0.7584853241480264,
+     0.9022340434672333
+    ],
+    "median": 0.9719122651992128
+   },
+   "pixel_pooled": {
+    "precision": {
+     "value": 0.8863974694930751,
+     "ci95": [
+      0.836501088279542,
+      0.9229259492006919
+     ]
+    },
+    "recall": {
+     "value": 0.7663369698562916,
+     "ci95": [
+      0.622015477589314,
+      0.9028120973089779
+     ]
+    }
+   },
+   "mean_dice_at_threshold_0.5": 0.787358541677817,
+   "images_dice_below_0.5": 8,
+   "images_with_no_overlap": 4,
+   "images_dice_at_least_0.9": 38,
+   "area_error_percentage_points": {
+    "mean_absolute": 2.231203213672342,
+    "median_absolute": 0.495967158564814
+   },
+   "dice_minus_kvasir": {
+    "mean_difference": -0.10315514390101543,
+    "ci95": [
+     -0.1811941228888837,
+     -0.03222374937693047
+    ]
+   }
+  },
+  {
+   "run": "resnet34_strongaug",
+   "tta": true,
+   "dataset": "CVC-ColonDB",
+   "threshold": 0.4,
+   "n_images": 380,
+   "per_image_dice": {
+    "mean": 0.7646966992724982,
+    "ci95": [
+     0.7367742401633035,
+     0.7911149430425742
+    ],
+    "median": 0.873800714652357
+   },
+   "per_image_iou": {
+    "mean": 0.6753702644799814,
+    "ci95": [
+     0.6474483940845298,
+     0.7022280906334201
+    ],
+    "median": 0.7758846413293803
+   },
+   "per_image_precision": {
+    "mean": 0.7972000967388757,
+    "ci95": [
+     0.7702919966857523,
+     0.822476481923011
+    ],
+    "median": 0.8846509548354466
+   },
+   "per_image_recall": {
+    "mean": 0.7974116619202759,
+    "ci95": [
+     0.7668727601214935,
+     0.8265887359623513
+    ],
+    "median": 0.9501734324028626
+   },
+   "pixel_pooled": {
+    "precision": {
+     "value": 0.8405177897443391,
+     "ci95": [
+      0.7939960276325471,
+      0.8795408787084755
+     ]
+    },
+    "recall": {
+     "value": 0.667686138555117,
+     "ci95": [
+      0.605423021972801,
+      0.733442675368106
+     ]
+    }
+   },
+   "mean_dice_at_threshold_0.5": 0.7616288416201635,
+   "images_dice_below_0.5": 50,
+   "images_with_no_overlap": 21,
+   "images_dice_at_least_0.9": 162,
+   "area_error_percentage_points": {
+    "mean_absolute": 2.9281890702365665,
+    "median_absolute": 0.544773519163763
+   },
+   "dice_minus_kvasir": {
+    "mean_difference": -0.13392789060808108,
+    "ci95": [
+     -0.17132815850239466,
+     -0.09432008848642781
+    ]
+   }
+  },
+  {
+   "run": "resnet34_strongaug",
+   "tta": true,
+   "dataset": "CVC-300",
+   "threshold": 0.4,
+   "n_images": 60,
+   "per_image_dice": {
+    "mean": 0.8721117524840116,
+    "ci95": [
+     0.8374646578134849,
+     0.903298121035356
+    ],
+    "median": 0.9211093627065303
+   },
+   "per_image_iou": {
+    "mean": 0.7925217797786611,
+    "ci95": [
+     0.7476998803060619,
+     0.8332916080486585
+    ],
+    "median": 0.8537560593559596
+   },
+   "per_image_precision": {
+    "mean": 0.8096532138870709,
+    "ci95": [
+     0.7642186532032849,
+     0.8509161785510566
+    ],
+    "median": 0.8668836310783876
+   },
+   "per_image_recall": {
+    "mean": 0.9721186580890816,
+    "ci95": [
+     0.9637755267819226,
+     0.979534880557087
+    ],
+    "median": 0.9815716234200107
+   },
+   "pixel_pooled": {
+    "precision": {
+     "value": 0.8053875512119201,
+     "ci95": [
+      0.7417693821877644,
+      0.8660663407581328
+     ]
+    },
+    "recall": {
+     "value": 0.9727161054797574,
+     "ci95": [
+      0.9656159937677112,
+      0.979128788486848
+     ]
+    }
+   },
+   "mean_dice_at_threshold_0.5": 0.884299167210944,
+   "images_dice_below_0.5": 1,
+   "images_with_no_overlap": 0,
+   "images_dice_at_least_0.9": 40,
+   "area_error_percentage_points": {
+    "mean_absolute": 0.7213066202090592,
+    "median_absolute": 0.38205574912892004
+   },
+   "dice_minus_kvasir": {
+    "mean_difference": -0.026512837396567623,
+    "ci95": [
+     -0.06907545233586963,
+     0.016127271119268774
+    ]
+   }
+  }
+ ]
+}

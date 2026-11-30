@@ -1,0 +1,128 @@
+[
+ {
+  "fix": "resnet34_strongaug",
+  "dataset": "kvasir",
+  "shipped": 0.8939627548804736,
+  "fixed": 0.8986245898805792,
+  "mean_difference": 0.004661835000105319,
+  "ci95": [
+   -0.005034662401760489,
+   0.01604813536980147
+  ],
+  "images_a_better": 51,
+  "images_b_better": 48,
+  "images_tied": 1
+ },
+ {
+  "fix": "resnet34_strongaug",
+  "dataset": "ETIS-LaribPolypDB",
+  "shipped": 0.6490024414313013,
+  "fixed": 0.6687560406450138,
+  "mean_difference": 0.019753599213712437,
+  "ci95": [
+   -0.005818618727179612,
+   0.04627796986303398
+  ],
+  "images_a_better": 93,
+  "images_b_better": 76,
+  "images_tied": 27
+ },
+ {
+  "fix": "resnet34_strongaug",
+  "dataset": "CVC-ColonDB",
+  "shipped": 0.754313778074239,
+  "fixed": 0.7646966992724982,
+  "mean_difference": 0.010382921198259232,
+  "ci95": [
+   -0.0044762254954236825,
+   0.025072973711490715
+  ],
+  "images_a_better": 208,
+  "images_b_better": 156,
+  "images_tied": 16
+ },
+ {
+  "fix": "resnet34_strongaug",
+  "dataset": "CVC-ClinicDB",
+  "shipped": 0.8062857297083988,
+  "fixed": 0.7954694459795638,
+  "mean_difference": -0.010816283728835077,
+  "ci95": [
+   -0.036469500557924896,
+   0.004781424297913075
+  ],
+  "images_a_better": 29,
+  "images_b_better": 31,
+  "images_tied": 2
+ },
+ {
+  "fix": "resnet34_strongaug",
+  "dataset": "CVC-300",
+  "shipped": 0.8719921635803826,
+  "fixed": 0.8721117524840116,
+  "mean_difference": 0.00011958890362887738,
+  "ci95": [
+   -0.020870455020296854,
+   0.026480477724214736
+  ],
+  "images_a_better": 25,
+  "images_b_better": 35,
+  "images_tied": 0
+ },
+ {
+  "fix": "resnet34_colourfix",
+  "dataset": "ETIS-LaribPolypDB",
+  "shipped": 0.6490024414313013,
+  "fixed": 0.6412319779639148,
+  "mean_difference": -0.007770463467386447,
+  "ci95": [
+   -0.026140615880171414,
+   0.010730034991471696
+  ],
+  "images_a_better": 70,
+  "images_b_better": 100,
+  "images_tied": 26
+ },
+ {
+  "fix": "resnet34_colourfix",
+  "dataset": "CVC-ColonDB",
+  "shipped": 0.754313778074239,
+  "fixed": 0.7580080014199723,
+  "mean_difference": 0.0036942233457332124,
+  "ci95": [
+   -0.009308254827276683,
+   0.017557628849340257
+  ],
+  "images_a_better": 129,
+  "images_b_better": 236,
+  "images_tied": 15
+ },
+ {
+  "fix": "resnet34_colourfix",
+  "dataset": "CVC-ClinicDB",
+  "shipped": 0.8062857297083988,
+  "fixed": 0.7934248428957597,
+  "mean_difference": -0.01286088681263936,
+  "ci95": [
+   -0.04078427963658155,
+   0.006594126280210473
+  ],
+  "images_a_better": 17,
+  "images_b_better": 43,
+  "images_tied": 2
+ },
+ {
+  "fix": "resnet34_colourfix",
+  "dataset": "CVC-300",
+  "shipped": 0.8719921635803826,
+  "fixed": 0.8668649749324118,
+  "mean_difference": -0.0051271886479708935,
+  "ci95": [
+   -0.027486974859624973,
+   0.02184381601567772
+  ],
+  "images_a_better": 19,
+  "images_b_better": 41,
+  "images_tied": 0
+ }
+]

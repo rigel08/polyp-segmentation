@@ -1,0 +1,17 @@
+{
+ "model": "ResNet34 U-Net (ImageNet) + TTA",
+ "image_size": 256,
+ "threshold": 0.4,
+ "tta": true,
+ "mean": [
+  0.485,
+  0.456,
+  0.406
+ ],
+ "std": [
+  0.229,
+  0.224,
+  0.225
+ ],
+ "notes": "### How good is it?\n\n| Images from | Images | Mean Dice (95% CI) |\n|---|---:|---|\n| Kvasir-SEG held-out test (same source as training) | 100 | 0.894 (0.862 to 0.920) |\n| ETIS-Larib (other source) | 196 | 0.649 (0.598 to 0.699) |\n| CVC-ColonDB (other source) | 380 | 0.754 (0.726 to 0.781) |\n\nDice measures overlap with an expert outline (1 is perfect). One training run; all images contain a\npolyp; frames from the same video are not independent, so the real uncertainty is larger. Expect worse\nresults on small polyps and on equipment unlike the training data.\n\nTraining data: Jha et al., *Kvasir-SEG: A segmented polyp dataset*, MMM 2020 (research and\neducational use only).\n"
+}

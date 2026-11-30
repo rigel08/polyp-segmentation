@@ -1,0 +1,207 @@
+[
+ {
+  "inliers": 8,
+  "a": "cju1c4fcu40hl07992b8gj0c8",
+  "b": "cju3ykamdj9u208503pygyuc8"
+ },
+ {
+  "inliers": 8,
+  "a": "cju1cu1u2474n0878tt7v4tdr",
+  "b": "cju7dsrtb2f8i085064kwugfk"
+ },
+ {
+  "inliers": 8,
+  "a": "cju1d50a94qf50855wsowacrc",
+  "b": "cju774fmayxif0818u2g79usw"
+ },
+ {
+  "inliers": 8,
+  "a": "cju2xlcqxy9c60988vjacdznb",
+  "b": "cju5ktjwofed70817eg58ef7u"
+ },
+ {
+  "inliers": 8,
+  "a": "cju42dwedlmk60871jbgu4ehi",
+  "b": "cju8bbznkrf5g0871jncffynk"
+ },
+ {
+  "inliers": 8,
+  "a": "cju7d8m3b2e210755l8fj1yph",
+  "b": "cju7dglf226g50987ohbthl19"
+ },
+ {
+  "inliers": 8,
+  "a": "cjyzjzssvd8pq0838f4nolj5l",
+  "b": "cjyzu9th0qt4r0a46pyl4zik0"
+ },
+ {
+  "inliers": 8,
+  "a": "cjyzjzssvd8pq0838f4nolj5l",
+  "b": "ck2da7fwcjfis07218r1rvm95"
+ },
+ {
+  "inliers": 8,
+  "a": "cjyztzaqtrv430848l8xgcerw",
+  "b": "cjyzurzvohqnr0794es1itzek"
+ },
+ {
+  "inliers": 8,
+  "a": "cjyzu3reghjya0794w7pwoi50",
+  "b": "cjyzurzvohqnr0794es1itzek"
+ },
+ {
+  "inliers": 8,
+  "a": "cjyzu3reghjya0794w7pwoi50",
+  "b": "cjz14qsk2wci60794un9ozwmw"
+ },
+ {
+  "inliers": 9,
+  "a": "cju13hp5rnbjx0835bf0jowgx",
+  "b": "cju35k2fr3vc50988c85qkrwg"
+ },
+ {
+  "inliers": 9,
+  "a": "cju2omjpeqj5a0988pjdlb8l1",
+  "b": "cju5x7iskmad90818frchyfwd"
+ },
+ {
+  "inliers": 9,
+  "a": "cjyztzaqtrv430848l8xgcerw",
+  "b": "cjyzu3reghjya0794w7pwoi50"
+ },
+ {
+  "inliers": 9,
+  "a": "cjyztzaqtrv430848l8xgcerw",
+  "b": "cjz14qsk2wci60794un9ozwmw"
+ },
+ {
+  "inliers": 10,
+  "a": "cju5i5oh2efg60987ez6cpf72",
+  "b": "ck2bxskgxxzfv08386xkqtqdy"
+ },
+ {
+  "inliers": 13,
+  "a": "cju2yb31a8e8u0878wdashg7o",
+  "b": "cju43in5fm22c08175rxziqrk"
+ },
+ {
+  "inliers": 17,
+  "a": "cju2qxxko229x08786gvxxhur",
+  "b": "cju6xlygpw7bs0818n691jsq4"
+ },
+ {
+  "inliers": 19,
+  "a": "cju42dwedlmk60871jbgu4ehi",
+  "b": "cju43b8daly4408170e5ev06g"
+ },
+ {
+  "inliers": 20,
+  "a": "cju6wuojavt740818b5qcv3iw",
+  "b": "cju88rl5eo94l0850kf5wtrm1"
+ },
+ {
+  "inliers": 21,
+  "a": "cju77afzlz3kp07550x5nafzs",
+  "b": "cju84kplnl1y30755ropua1b0"
+ },
+ {
+  "inliers": 26,
+  "a": "cju6uzxk0v83p0801rcwnexdu",
+  "b": "cju89y9h0puti0818i5yw29e6"
+ },
+ {
+  "inliers": 32,
+  "a": "cju43b8daly4408170e5ev06g",
+  "b": "cju8bbznkrf5g0871jncffynk"
+ },
+ {
+  "inliers": 138,
+  "a": "cju1dfeupuzlw0835gnxip369",
+  "b": "cjyzul1qggwwj07216mhiv5sy"
+ },
+ {
+  "inliers": 138,
+  "a": "cju5fydrud94708507vo6oy21",
+  "b": "cju7avvi51iox0817ym55y6tt"
+ },
+ {
+  "inliers": 169,
+  "a": "cju45jpvfn6c809873pv1i34s",
+  "b": "cjyzkmjy8evns070165gf9dmq"
+ },
+ {
+  "inliers": 186,
+  "a": "cju7fnfv02tt90801djnix9m8",
+  "b": "cjyzuio1qgh040763k56deohv"
+ },
+ {
+  "inliers": 209,
+  "a": "cju7ehljc2or70871261br8ai",
+  "b": "cjyzufihqquiw0a46jatrbwln"
+ },
+ {
+  "inliers": 211,
+  "a": "cju2i6acqvo6l0799u20fift8",
+  "b": "cjz14qsk2wci60794un9ozwmw"
+ },
+ {
+  "inliers": 216,
+  "a": "cju13hp5rnbjx0835bf0jowgx",
+  "b": "cjyzu9th0qt4r0a46pyl4zik0"
+ },
+ {
+  "inliers": 217,
+  "a": "cju5ddda9bkkt0850enzwatb1",
+  "b": "cjyzkpsbjdsjq07211dfi4sru"
+ },
+ {
+  "inliers": 220,
+  "a": "cju1g20bdwq6u0835e16xugcd",
+  "b": "cjyzurzvohqnr0794es1itzek"
+ },
+ {
+  "inliers": 249,
+  "a": "cju5y4hgqmk0i08180rjhbwvp",
+  "b": "cjyzlw7f9faqr070129au64sq"
+ },
+ {
+  "inliers": 251,
+  "a": "cju3tp94kfstl08181awh6z49",
+  "b": "cjyzk8qieoboa0848ogj51wwm"
+ },
+ {
+  "inliers": 251,
+  "a": "cju77g99iyxc00817zqi2ppor",
+  "b": "cjyztzaqtrv430848l8xgcerw"
+ },
+ {
+  "inliers": 255,
+  "a": "cju7b10ce1mnm08011c5bwyr4",
+  "b": "cjyzu3reghjya0794w7pwoi50"
+ },
+ {
+  "inliers": 260,
+  "a": "cju5jx7jzf7c90871c2i9aiov",
+  "b": "cjyzl833ndne80838pzuq6ila"
+ },
+ {
+  "inliers": 266,
+  "a": "cju33za6l2qy70988jhrlp2ev",
+  "b": "cjyzjzssvd8pq0838f4nolj5l"
+ },
+ {
+  "inliers": 346,
+  "a": "cju30bmab08bi0835mvlr6e0r",
+  "b": "cju77k828z46w0871r0avuoo9"
+ },
+ {
+  "inliers": 439,
+  "a": "cju76lsehyia10987u54vn8rb",
+  "b": "cju772304yw5t0818vbw8kkjf"
+ },
+ {
+  "inliers": 466,
+  "a": "cju886ryxnsl50801r93jai7q",
+  "b": "cju8amfdtqi4x09871tygrgqe"
+ }
+]
