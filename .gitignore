@@ -13,8 +13,18 @@ results/figures/external_cases_*.png
 space/__pycache__/
 # Model copy for the Spaces demo (rebuild with python -m src.build_space).
 space/model.onnx
-# Local server logs.
-results/*app_log.txt
 
-# Personal resume notes stay on this Mac
+# Personal notes and study material, kept locally only.
 RESUME.md
+OUTREACH.md
+LEARN.md
+INTERVIEW.md
+exercises/
+notebooks/
+# Logs, scratch tools and review outputs.
+results/**/*.txt
+results/duplicate_candidates.json
+results/figures/augmentation_check.png
+results/figures/duplicate_groups.png
+src/review_pairs.py
+requirements-lock.txt

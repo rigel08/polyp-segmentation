@@ -27,9 +27,9 @@ N_FEATURES = 500
 RATIO = 0.8  # Lowe ratio test: best match distance must be < RATIO x second best
 MIN_CANDIDATE_MATCHES = 10  # skip RANSAC for pairs with fewer good matches than this
 MIN_INLIERS_SAVED = 8  # weakest pairs worth reporting at all
-# Inliers needed to link two images. Judged by eye (``python -m src.review_pairs``): some pairs with
-# only 8 inliers clearly show the same scene, while other low-scoring pairs clearly do not. A wrong
-# link only forces two images into the same split; a missed link can leak. So link generously.
+# Inliers needed to link two images. Judged by eye on contact sheets of candidate pairs: some pairs
+# with only 8 inliers clearly show the same scene, while other low-scoring pairs clearly do not. A
+# wrong link only forces two images into the same split; a missed link can leak. So link generously.
 MIN_INLIERS = 8
 
 

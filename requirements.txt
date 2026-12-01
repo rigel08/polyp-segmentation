@@ -11,8 +11,4 @@ gradio==6.32.0
 onnx==1.23.2
 onnxruntime==1.32.0
 onnxscript==0.7.2
-jupyter==1.1.1
-nbconvert==7.17.2
-nbformat==5.11.1
-ipykernel==7.4.0
 pytest==9.2.0

@@ -14,4 +14,4 @@
 | Demo | Gradio, local, plus a CPU folder for Hugging Face | One command locally; nothing is uploaded by the project. |
 | Screenshot and examples | Openly licensed photos only | Dataset images are for research use. |
 | Weights in git | Not stored | Large files, trained on research-only data. A fresh clone must train first. |
-| Dataset images in figures and notebook | Kept, flagged | Kvasir-SEG allows research and education use with citation; check its terms if the repository is public. |
+| Dataset images in figures | Kept, flagged | Kvasir-SEG allows research and education use with citation; check its terms if the repository is public. |

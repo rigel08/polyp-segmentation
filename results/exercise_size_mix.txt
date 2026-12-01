@@ -1,7 +1,0 @@
-bin edges (share of image, %): [7.1, 17.0]
-images from           own size mix   Kvasir size mix      images per bin
-Kvasir-SEG test              0.894             0.894        [34, 33, 33]
-ETIS-LaribPolypDB            0.649             0.786       [157, 28, 11]
-CVC-ClinicDB                 0.806             0.804         [39, 14, 9]
-CVC-ColonDB                  0.754             0.702       [269, 70, 41]
-CVC-300                      0.872             0.930          [56, 3, 1]

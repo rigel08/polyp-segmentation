@@ -11,6 +11,6 @@
    (`DEPLOY.md`) is optional.
 6. Wait for the build, open the Space and try all three examples.
 
-Not tested here: the build on Hugging Face's own servers. The app was run only on this Mac. If the
+Not tested here: the build on Hugging Face's own servers. The app has been run only locally. If the
 build fails, read the Space's build log; the usual cause is a version in `requirements.txt` or
 `sdk_version` that their image does not offer.
