@@ -13,3 +13,5 @@ results/figures/external_cases_*.png
 space/__pycache__/
 # Model copy for the Spaces demo (rebuild with python -m src.build_space).
 space/model.onnx
+# Local server logs.
+results/*app_log.txt
