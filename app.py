@@ -36,10 +36,12 @@ def segment(image: np.ndarray | None, threshold: float):
     return overlay(image, pred=mask), text
 
 
-# A few held-out test images as one-click examples, if the dataset has been downloaded.
-examples = []
+# One-click examples: openly licensed photos that ship with the project (no expert masks), then a few
+# held-out test images if the dataset has been downloaded.
+example_paths = sorted((config.ROOT / "space" / "examples").glob("*.jpg"))
 if config.IMAGE_DIR.exists():
-    examples = [[str(config.IMAGE_DIR / f"{i}.jpg"), DEFAULT_THRESHOLD] for i in load_split()["test"][:4]]
+    example_paths += [config.IMAGE_DIR / f"{i}.jpg" for i in load_split()["test"][:4]]
+examples = [[str(p), DEFAULT_THRESHOLD] for p in example_paths]
 
 with gr.Blocks(title="Polyp segmentation demo") as demo:
     gr.Markdown(
@@ -61,7 +63,7 @@ with gr.Blocks(title="Polyp segmentation demo") as demo:
     button.click(segment, [image_in, threshold_in], [image_out, text_out])
     threshold_in.release(segment, [image_in, threshold_in], [image_out, text_out])
     if examples:
-        gr.Examples(examples, [image_in, threshold_in], label="Held-out test images")
+        gr.Examples(examples, [image_in, threshold_in], label="Examples: openly licensed photos, then held-out test images if downloaded")
 
 if __name__ == "__main__":
     demo.launch()
