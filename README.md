@@ -1,21 +1,43 @@
-# Polyp segmentation on colonoscopy images with U-Net
+# PolypShift: how far does a polyp segmenter travel?
 
-Marks which pixels of a colonoscopy image belong to a polyp. It compares a small U-Net written from
-scratch with a U-Net that uses an ImageNet-pretrained ResNet34 encoder, reports confidence
-intervals, studies where the model fails, exports to ONNX and has a local web demo.
+**A U-Net that scores 0.89 Dice on its home dataset and 0.65 on a dataset it never saw.**
+
+PolypShift marks which pixels of a colonoscopy image belong to a polyp, then tests the finished model,
+unchanged, on images from other sources. It compares a small U-Net written from scratch with an
+ImageNet-pretrained ResNet34 U-Net, reports 95% confidence intervals and studies the failures.
 
 > **Not a medical device.** This is a research and learning project. Do not use it for any
 > medical decision.
 
-**Headline (100 held-out images):** mean Dice **0.894** (95% CI 0.862 to 0.920), IoU **0.832**
-(0.794 to 0.864), pixel precision 0.927, recall 0.894. Pretrained ResNet34 U-Net with flip
-test-time augmentation, one training seed.
+![Dice on the home test set and on four outside sets, and by polyp size](results/figures/external_validation.png)
 
-**On data from elsewhere it does worse:** the same model, unchanged, scores **0.649** (0.598 to
-0.699) on 196 ETIS-Larib images and **0.754** (0.726 to 0.781) on 380 CVC-ColonDB images. See
+| Shipped model, no retraining | Images | Dice (95% CI) | IoU |
+|---|---:|---|---:|
+| Kvasir-SEG held-out test (same source as training) | 100 | **0.894** (0.862 to 0.920) | 0.832 |
+| ETIS-Larib (other source) | 196 | **0.649** (0.598 to 0.699) | 0.574 |
+| CVC-ColonDB (other source) | 380 | **0.754** (0.726 to 0.781) | 0.665 |
+| CVC-ClinicDB, 62-image subset | 62 | **0.806** (0.740 to 0.865) | 0.732 |
+
+**The finding:** the drop on ETIS is concentrated in small polyps (up to 7.1% of the image: 0.588,
+against 0.871 for that size at home), but size is not the whole story, since CVC-ColonDB does worst on
+large ones. Two quick fixes gave no clear gain. One training seed; details in
 [External validation](#external-validation).
 
-![Worst test cases](results/figures/worst_cases.png)
+[Model card](MODEL_CARD.md) · [Decisions](DECISIONS.md) ·
+[Guided walkthrough](LEARN.md) · [Interview questions](INTERVIEW.md)
+
+## Demo
+
+![The web demo outlining a polyp in an openly licensed example photo](docs/demo.png)
+
+```bash
+./demo.sh
+```
+
+Opens a local Gradio app: upload a colonoscopy frame or pick an example, and see the predicted mask.
+It needs the trained model in `checkpoints/`, which is not stored in git (see [How to run](#how-to-run));
+the script installs the pinned packages on first use. Example photo: Stephen Holland, M.D.,
+[CC BY 2.5](https://creativecommons.org/licenses/by/2.5/) ([credits](space/examples/ATTRIBUTION.md)).
 
 ## The problem
 
@@ -107,6 +129,8 @@ The averages hide a long tail: most images score high and a few fail badly.
 
 Done on the shipped model after every choice was fixed.
 
+![Worst test cases](results/figures/worst_cases.png)
+
 | Test subgroup | Images | Mean Dice (95% CI) |
 |---|---:|---|
 | Small polyps (0.7% to 7.1% of image) | 34 | 0.871 (0.800 to 0.926) |
@@ -170,7 +194,7 @@ Kvasir test polyps have a median area of 10.5%. The package's own Kvasir folder 
 because it may overlap our training images. A thumbnail comparison found no near-identical images
 between Kvasir-SEG and the external sets.
 
-![External validation](results/figures/external_validation.png)
+The figure for this section is at the top of this page.
 
 **Shipped model** (ResNet34 U-Net, ImageNet, TTA, threshold 0.40):
 
@@ -340,7 +364,9 @@ tests/        checks for metrics, shapes, flips and the split
 results/      metrics and figures from the real runs
 LEARN.md      guided explanation of every file and choice
 INTERVIEW.md  ten likely questions with answers
-OUTREACH.md   resume bullet and LinkedIn post draft
+MODEL_CARD.md intended use, data, metrics, limitations
+DECISIONS.md  choices made and why
+demo.sh       one-command local demo
 ```
 
 ## References

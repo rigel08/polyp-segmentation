@@ -15,3 +15,6 @@ space/__pycache__/
 space/model.onnx
 # Local server logs.
 results/*app_log.txt
+
+# Personal resume notes stay on this Mac
+RESUME.md
