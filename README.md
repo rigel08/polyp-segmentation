@@ -2,6 +2,8 @@
 
 [![tests](https://github.com/rigel08/polyp-segmentation/actions/workflows/tests.yml/badge.svg)](https://github.com/rigel08/polyp-segmentation/actions/workflows/tests.yml)
 
+**[▶ Try it live](https://rigel08.github.io/portfolio-site/demos/polyp/)**: the U-Net runs in your browser, so no image is uploaded.
+
 **A U-Net that scores 0.89 Dice on its home dataset and 0.65 on a dataset it never saw.**
 
 PolypShift marks which pixels of a colonoscopy image belong to a polyp, then tests the finished model,
