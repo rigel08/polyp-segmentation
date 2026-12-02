@@ -15,4 +15,4 @@ jobs:
           # same pinned versions as requirements.txt, without the demo and notebook tools
           grep -E "^(segmentation-models-pytorch|albumentations|opencv-python-headless|numpy|pandas|matplotlib|onnx|onnxruntime|pytest)==" requirements.txt | xargs pip install
       - name: Run unit tests (no data download)
-        run: pytest -q
+        run: python -m pytest -q
