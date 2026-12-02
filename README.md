@@ -11,6 +11,8 @@ a Gradio demo.
 
 ![Dice on the home test set and on four outside sets, and by polyp size](results/figures/external_validation.png)
 
+![Demo: pick an example colonoscopy image and segment the polyp](assets/demo.gif)
+
 ## Results
 
 | Images (shipped model, no retraining) | n | Dice (95% CI) | IoU |
